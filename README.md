@@ -1,3 +1,3 @@
-# AI-ED 101
+# AI-exploration
 
 Welcome to your lessons on Agentic Development.
